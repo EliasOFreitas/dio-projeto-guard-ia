@@ -23,7 +23,7 @@ Em relação ao repositório base (`dio-agent`), a seguinte estrutura foi altera
 * **`skills/vulnerability-analysis/SKILL.MD`**: Roteiro defensivo que instrui o agente na condução de análises de vulnerabilidades e avaliação de riscos.
 * **`skills/vulnerability-analysis/README.MD`**: Documentação explicativa sobre o objetivo e fluxo da skill `vulnerability-analysis`.
 * **`agent/knowledge/security-basics.md`**: Base de conhecimento com conceitos de Tríade CID, Ameaça/Vulnerabilidade/Risco, severidade e boas práticas de AppSec.
-* **`agent/app.py`**: Aplicação de teste em Python contendo o login vulnerável a SQL Injection e sua versão corrigida com consultas parametrizadas.
+* **`agent/app.py`**: Aplicação de teste em Python contendo o login vulnerável a SQL Injection.
 
 ### 📝 Arquivos Modificados:
 * **`agent/persona.md`**: Adicionada a seção `# Especialização em Segurança` para ajustar o tom investigativo e defensivo do mentor.
