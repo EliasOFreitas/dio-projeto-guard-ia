@@ -1,4 +1,4 @@
-# 🛡️ DIO Agent - GuardiIA (Especialização em Cibersegurança)
+# 🛡️ DIO Agent - GuardIA (Especialização em Cibersegurança)
 
 Repositório evoluído do **DIO Agent**, adaptado para atuar como um **Mentor Especialista em Cibersegurança e AppSec**, como parte do Desafio de Projeto Santander / DIO.
 
@@ -6,7 +6,7 @@ Repositório evoluído do **DIO Agent**, adaptado para atuar como um **Mentor Es
 
 ## 📌 Sobre a Especialização
 
-O **DIO Agent - GuardiIA** foi especializado para auxiliar estudantes e desenvolvedores a pensarem como analistas de segurança. Em vez de entregar apenas respostas prontas, o agente:
+O **DIO Agent - GuardIA** foi especializado para auxiliar estudantes e desenvolvedores a pensarem como analistas de segurança. Em vez de entregar apenas respostas prontas, o agente:
 
 * **Investiga o contexto** antes de sugerir comandos ou ações;
 * **Avalia riscos** considerando Impacto, Probabilidade e Severidade;
